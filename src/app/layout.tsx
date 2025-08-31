@@ -26,6 +26,9 @@ export default function RootLayout({
     <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        style={{ zIndex: 0 }}
+ cz-shortcut-listen="true"
+     
       >
         {children}
       </body>
